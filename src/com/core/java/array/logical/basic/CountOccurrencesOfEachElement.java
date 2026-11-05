@@ -5,7 +5,7 @@ public class CountOccurrencesOfEachElement {
 
     public static void main(String[] args) {
 
-        int[] array = {10, 20, 10, 30, 10, 20};
+        int[] array = {1, 2, 3, 2, 1, 4, 2};
 
         // Approach 1: Brute force
 //        for (int i = 0; i < array.length - 1; i++) {

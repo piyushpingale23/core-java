@@ -4,23 +4,21 @@ public class SecondLargestDistinctElement {
 
     public static void main(String[] args) {
 
-        int[] array = {10, 5, 20, 8, 20};
+        int[] array = {10, 20, 5, 20, 15};
 
-        int firstLargest = Integer.MIN_VALUE;
-        int secondLargest = Integer.MIN_VALUE;
+        int firstLargest = 0;
+        int secondLargest = 0;
 
         for (int i = 0; i < array.length; i++) {
 
             if (array[i] > firstLargest) {
                 secondLargest = firstLargest;
                 firstLargest = array[i];
-            } else if (array[i] > secondLargest && array[i] != firstLargest) {
-                secondLargest = array[i];
             }
 
         }
 
-        System.out.println(firstLargest);
-        System.out.println(secondLargest);
+        System.out.println("First largest element in array : " + firstLargest);
+        System.out.println("Second largest element in array: " + secondLargest);
     }
 }

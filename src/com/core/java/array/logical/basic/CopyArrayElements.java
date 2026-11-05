@@ -6,7 +6,7 @@ public class CopyArrayElements {
 
     public static void main(String[] args) {
 
-        int[] originalArray = {10, 20, 10, 30, 10, 20};
+        int[] originalArray = {10, 20, 30, 40, 50};
         int[] copyArray = new int[originalArray.length];
 
         // Approach 1: Brute force technique
@@ -17,7 +17,11 @@ public class CopyArrayElements {
         // Approach 2: 2 Pointers technique
         int left = 0;
         int right = originalArray.length - 1;
-        while (left < right) {
+//        int mid = (left + right) / 2;
+//        if (mid % 2 == 0) {
+//            copyArray[mid] = originalArray[mid];
+//        }
+        while (left <= right) {
             copyArray[left] = originalArray[left];
             copyArray[right] = originalArray[right];
 

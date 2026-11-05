@@ -5,8 +5,8 @@ import java.util.Arrays;
 public class CheckArrayEquality {
 
     public static void main(String[] args) {
-        int[] array1 = {1, 2};
-        int[] array2 = {1, 2};
+        int[] array1 = {1, 2, 3, 4};
+        int[] array2 = {1, 2, 3, 4};
         System.out.println("First array: " + Arrays.toString(array1));
         System.out.println("First array: " + Arrays.toString(array2));
 
@@ -24,9 +24,9 @@ public class CheckArrayEquality {
         }
 
         if (isEqual) {
-            System.out.println("Both array are equal.");
+            System.out.println("Arrays are equal");
         } else {
-            System.out.println("Both array are not equal.");
+            System.out.println("Arrays are not equal");
         }
     }
 }

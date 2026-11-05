@@ -4,7 +4,7 @@ public class LargestElementInArray {
 
     public static void main(String[] args) {
 
-        int[] array = {10, 40, 20, 60};
+        int[] array = {10, 25, 5, 40, 15};
 
         int largestElement = array[0];
 

@@ -6,7 +6,7 @@ public class MoveZerosToEnd {
 
     public static void main(String[] args) {
 
-        int[] array = {1, 0, 0, 2, 0, 5};
+        int[] array = {0, 1, 0, 3, 12, 0, 5};
 
         System.out.println("Original array: " + Arrays.toString(array));
 
@@ -23,21 +23,6 @@ public class MoveZerosToEnd {
             }
 
         }
-
-//        int left = 0;
-//        int right = array.length - 1;
-//        while (left < right) {
-//            if (array[left] == 0 && array[right] != 0) {
-//                int temp = array[left];
-//                array[left] = array[right];
-//                array[right] = temp;
-//            }
-//
-//            left ++;
-//            right --;
-//        }
-
-
 
         System.out.println("Array after moving zeros: " + Arrays.toString(array));
     }

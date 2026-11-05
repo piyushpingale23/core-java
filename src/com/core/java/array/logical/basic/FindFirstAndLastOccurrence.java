@@ -3,7 +3,7 @@ package com.core.java.array.logical.basic;
 public class FindFirstAndLastOccurrence {
 
     public static void main(String[] args) {
-        int[] array = {10, 20, 40, 10, 20, 10, 4, 30};
+        int[] array = {1, 2, 3, 2, 4, 2, 5};
 
         // Approach 1: Brute force
         int startIndex = 0;

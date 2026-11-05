@@ -7,7 +7,7 @@ public class RemoveElementFromArray {
 
     public static void main(String[] args) {
 
-        int[] array = {1, 2, 3, 4, 5, 3, 2, 2, 1};
+        int[] array = {1, 2, 3, 2, 4, 2, 5};
 
         System.out.println("Original array: " + Arrays.toString(array));
 

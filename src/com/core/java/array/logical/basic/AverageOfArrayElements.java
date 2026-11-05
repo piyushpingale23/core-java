@@ -4,7 +4,7 @@ public class AverageOfArrayElements {
 
     public static void main(String[] args) {
 
-        int[] array = {1, 2, 3, 4, 5, 6, 7};
+        int[] array = {4, 1, 3, 6, 2};
 
         int sum = 0;
 

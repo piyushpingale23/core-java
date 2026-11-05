@@ -6,7 +6,7 @@ public class SearchElementInArray {
 
     public static void main(String[] args) {
 
-        int[] array = {1, 2, 3, 4, 5, 6, 7};
+        int[] array = {10, 20, 30, 40, 50};
 
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter target element: ");

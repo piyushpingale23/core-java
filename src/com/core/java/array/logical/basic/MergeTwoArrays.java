@@ -6,8 +6,8 @@ public class MergeTwoArrays {
 
     public static void main(String[] args) {
 
-        int[] array1 = {1, 2};
-        int[] array2 = {3, 4};
+        int[] array1 = {1, 2, 3};
+        int[] array2 = {4, 5, 6};
         int[] newArray = new int[array1.length + array2.length];
 
         System.out.println("First array: " + Arrays.toString(array1));

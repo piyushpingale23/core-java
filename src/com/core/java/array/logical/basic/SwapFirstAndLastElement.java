@@ -6,7 +6,7 @@ public class SwapFirstAndLastElement {
 
     public static void main(String[] args) {
 
-        int[] array = {1, 0, 0, 2, 0, 5};
+        int[] array = {10, 20, 30, 40, 50};
 
         System.out.println("Original array: " + Arrays.toString(array));
 

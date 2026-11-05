@@ -4,7 +4,7 @@ public class SmallestElementInArray {
 
     public static void main(String[] args) {
 
-        int[] array = {10, 40, 5, 20, 60};
+        int[] array = {10, 25, 5, 40, 15};
 
         int smallestElement = array[0];
 

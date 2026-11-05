@@ -6,7 +6,7 @@ public class ReverseAnArray {
 
     public static void main(String[] args) {
 
-        int[] array = {1, 2, 3, 4, 5, 6, 7};
+        int[] array = {1, 2, 3, 4, 5};
         System.out.println("Original Array: " + Arrays.toString(array));
 
         // Approach 1:
