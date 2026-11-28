@@ -1,53 +1,53 @@
 package com.core.java.java_17.sealed;
 
-sealed class Payment permits CardPayment, CashPayment, UpiPayment {
+sealed class Vehicle permits Car, Bike, Truck {
 
-    void process() {
-        System.out.println("Processing payment");
+    void start() {
+        System.out.println("Starting vehicle");
     }
 }
 
 // Inheritance stops here
-final class CardPayment extends Payment {
+final class Car extends Vehicle {
 
     @Override
-    void process() {
-        System.out.println("Processing card payment");
+    void start() {
+        System.out.println("Starting car");
     }
 }
 
 // Inheritance remains restricted
-sealed class CashPayment extends Payment permits CashOnDelivery {
+sealed class Bike extends Vehicle permits SportsBike {
 
     @Override
-    void process() {
-        System.out.println("Processing cash payment");
+    void start() {
+        System.out.println("Starting bike");
     }
 }
 
-final class CashOnDelivery extends CashPayment {
+final class SportsBike extends Bike {
 
     @Override
-    void process() {
-        System.out.println("Processing cash on delivery");
+    void start() {
+        System.out.println("Starting sports bike");
     }
 }
 
 // Inheritance is reopened
-non-sealed class UpiPayment extends Payment {
+non-sealed class Truck extends Vehicle {
 
     @Override
-    void process() {
-        System.out.println("Processing UPI payment");
+    void start() {
+        System.out.println("Starting truck");
     }
 }
 
-// Allowed because UpiPayment is non-sealed
-class GooglePay extends UpiPayment {
+// Allowed because Truck is non-sealed
+class ElectricTruck extends Truck {
 
     @Override
-    void process() {
-        System.out.println("Processing Google Pay payment");
+    void start() {
+        System.out.println("Starting electric truck");
     }
 }
 
@@ -55,12 +55,12 @@ public class SealedClassMain {
 
     public static void main(String[] args) {
 
-        Payment p1 = new CardPayment();
-        Payment p2 = new CashOnDelivery();
-        Payment p3 = new GooglePay();
+        Vehicle v1 = new Car();
+        Vehicle v2 = new SportsBike();
+        Vehicle v3 = new ElectricTruck();
 
-        p1.process();
-        p2.process();
-        p3.process();
+        v1.start();
+        v2.start();
+        v3.start();
     }
 }

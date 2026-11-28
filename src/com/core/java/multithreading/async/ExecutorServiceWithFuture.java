@@ -42,8 +42,7 @@ public class ExecutorServiceWithFuture {
          * Create a fixed thread pool containing 10 worker threads.
          * ExecutorService provides more functionality than Executor, including submit(), shutdown(), etc.
          */
-        ExecutorService executorService =
-                Executors.newFixedThreadPool(10);
+        ExecutorService executorService = Executors.newFixedThreadPool(10);
 
         /*
          * submit() accepts the task and returns a Future.

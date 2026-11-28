@@ -10,7 +10,7 @@ public class InterruptExample extends Thread {
             try {
                 System.out.println("Child thread execution: " + i);
 
-                // Child thread goes to TIMED_WAITING state.
+                // Thread enters TIMED_WAITING state.
                 Thread.sleep(2000);
 
             } catch (InterruptedException e) {
@@ -33,10 +33,12 @@ public class InterruptExample extends Thread {
 
         t1.start();
 
-        // Let the child thread run for 3 seconds.
+        // Allow child thread to execute for 3 seconds.
         Thread.sleep(3000);
 
-        // Send an interrupt request to the child thread.
+        System.out.println("Interrupting child thread...");
+
+        // Interrupt child thread while it is sleeping.
         t1.interrupt();
 
         System.out.println("Main thread end!");

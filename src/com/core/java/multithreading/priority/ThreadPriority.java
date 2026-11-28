@@ -3,8 +3,7 @@ package com.core.java.multithreading.priority;
 public class ThreadPriority extends Thread {
 
     public void run() {
-        System.out.println("Thread Name: " + Thread.currentThread().getName());
-        System.out.println("Priority: " + Thread.currentThread().getPriority());
+        System.out.println("Thread Name: " + Thread.currentThread().getName() + " with priority : " + Thread.currentThread().getPriority());
     }
 
     public static void main(String[] args) {

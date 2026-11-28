@@ -23,6 +23,9 @@ public class JoinExample extends Thread {
         JoinExample t1 = new JoinExample();
         t1.start();
 
+        // Main thread is still in 'RUNNABLE' state, but it waits to child threads to complete
+        System.out.println("Main thread state: " + Thread.currentThread().getState());
+
         // Main thread waits until child thread (t1) completes.
         t1.join();
 
