@@ -48,7 +48,7 @@ public void methodB() {
 3. `methodB()` releases the lock. Hold count = 1.
 4. `methodA()` releases the lock. Hold count = 0.
 5. The lock becomes available to other threads.
-6. **A&#x20;**`ReentrantLock` object allows only one thread at a time to acquire its lock.
+6. `ReentrantLock` object allows only one thread at a time to acquire its lock.
 
 **Important:**
 

@@ -612,9 +612,7 @@ Java provides four built-in rejection policies.
 | Policy              | Behaviour                                             |
 |---------------------|-------------------------------------------------------|
 | AbortPolicy         | Throws RejectedExecutionException                     |
-| CallerRunsPolicy    | Executes task in the calling thread                   |
 | DiscardPolicy       | Silently discards the new task                        |
-| DiscardOldestPolicy | Removes the oldest queued task and retries submission |
 
 Example:
 
@@ -642,19 +640,9 @@ RejectedExecutionException
 
 Use when losing a task is unacceptable and the application should handle rejection explicitly.
 
-**CallerRunsPolicy**
-
-Use when slowing down the submitting thread is an acceptable form of backpressure.
-
 **DiscardPolicy**
 
 Use only when silently losing a task is acceptable.
-
-**DiscardOldestPolicy**
-
-Use when older queued tasks are less important than newer tasks.
-
-Be careful with DiscardPolicy and DiscardOldestPolicy in business applications because they can silently lose important work.
 
 ---
 
@@ -832,12 +820,6 @@ keepAliveTime   = 0
 workQueue       = unbounded LinkedBlockingQueue
 ```
 
-**Production consideration:**
-
-These factory methods are convenient, but some use unbounded queues or potentially unbounded thread creation.
-
-For applications requiring strict resource control, explicitly configuring ThreadPoolExecutor with a bounded queue and a suitable rejection policy is often preferable.
-
 ---
 
 # Part 2: CompletableFuture
@@ -867,13 +849,9 @@ For example:
 
 ```java
 Future<Integer> future1 = executor.submit(() -> 100);
-
 Future<Integer> future2 = executor.submit(() -> 200);
-
 Integer result1 = future1.get();
-
 Integer result2 = future2.get();
-
 Integer total = result1 + result2;
 ```
 
@@ -1021,13 +999,6 @@ Important points:
 - Does not return a result.
 - Returns `CompletableFuture<Void>`.
 
-Example use cases:
-
-- Sending notifications.
-- Sending emails.
-- Logging events.
-- Performing background operations.
-
 ### 15.2 supplyAsync()
 
 `supplyAsync()` is used when we want to execute a task asynchronously and get a result.
@@ -1050,13 +1021,6 @@ Important points:
 - Executes Supplier asynchronously.
 - Returns a result.
 - Returns `CompletableFuture<T>`.
-
-Example use cases:
-
-- Fetching customer details.
-- Calculating order amount.
-- Fetching product information.
-- Calling an external service.
 
 ### Difference
 
@@ -1390,10 +1354,10 @@ Combining results
          thenCombine()
               |
               v
-       1000 + 100
+         1000 + 100
               |
               v
-           1100
+             1100
 ```
 
 Important points:

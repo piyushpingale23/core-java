@@ -280,7 +280,7 @@ The notifying thread must exit the synchronized block or method before the waiti
 
 ---
 
-## 6. Important Interview Points
+## 6. Important Points
 
 1. Every Java object can be associated with a monitor lock.
 2. A synchronized instance method uses the current object's monitor.

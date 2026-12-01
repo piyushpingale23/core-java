@@ -4,14 +4,26 @@ public class ObserverMain {
 
     public static void main(String[] args) {
 
-        NewsAgency newsAgency = new NewsAgency();
+        // Create Observable
+        Observable youtubeChannel = new Observable();
 
-        Observer mobile = new MobileApp();
-        Observer email = new EmailService();
+        // Create Observers
+        Observer subscriberOne = new SubscriberOne();
+        Observer subscriberTwo = new SubscriberTwo();
 
-        newsAgency.addObserver(mobile);
-        newsAgency.addObserver(email);
+        // Register observers
+        youtubeChannel.add(subscriberOne);
+        youtubeChannel.add(subscriberTwo);
 
-        newsAgency.publishNews("Java 21 Released!");
+        // Notify all subscribers
+        youtubeChannel.notify("New Java video uploaded!");
+
+        System.out.println("------------------------");
+
+        // Remove subscriber two
+        youtubeChannel.remove(subscriberTwo);
+
+        // Notify again
+        youtubeChannel.notify("New Spring Boot video uploaded!");
     }
 }

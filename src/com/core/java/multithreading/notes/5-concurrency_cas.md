@@ -1,20 +1,8 @@
 # Java Concurrency
 
-## 1. What is Concurrency?
+## 1. Concurrency vs Parallelism
 
-Concurrency means multiple threads can make progress during overlapping periods of time.
-
-For example:
-
-- Thread A processes a bank transaction.
-- Thread B sends an email.
-- Thread C processes another request.
-
-All these threads can make progress without necessarily waiting for one another.
-
-### Concurrency vs Parallelism
-
-#### **1. Concurrency**
+#### **1.1 Concurrency**
 
 Concurrency means multiple tasks make progress during overlapping periods of time.
 
@@ -25,7 +13,7 @@ Concurrency means multiple tasks make progress during overlapping periods of tim
 
 **Example:** One CPU core handling two threads.
 
-#### **2. Parallelism**
+#### **1.2 Parallelism**
 
 Parallelism means multiple tasks are actually executing at the same time.
 
